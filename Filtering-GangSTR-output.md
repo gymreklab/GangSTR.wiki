@@ -29,8 +29,8 @@ If a large cohort is available, we additionally recommend the locus level filter
 
 For identifying candidate repeat expansions, we recommend the additional filters (beyond level 1):
 
-* `--expansion-prob-het 0.9`: Keeps loci with a posterior probability of a heterozygous expansion beyond a specified threshold greater than 90%. Apply this for autosomal dominant disorders.
-* `--expansion-prob-hom 0.9`: Keeps loci with a posterior probability of a homozygous expansion beyond a specified threshold greater than 90%. Apply this for autosomal recessive disorders.
+* `--expansion-prob-het 0.8`: Keeps loci with a posterior probability of a heterozygous expansion beyond a specified threshold greater than 80%. Apply this for autosomal dominant disorders.
+* `--expansion-prob-hom 0.8`: Keeps loci with a posterior probability of a homozygous expansion beyond a specified threshold greater than 80%. Apply this for autosomal recessive disorders.
 * `--min-call-DP 50: Flags loci without a sufficient number of read pairs to accurately estimate expansion probability.
 
 See [Identifying repeat expansions](https://github.com/gymreklab/GangSTR/wiki/Identifying-repeat-expansions-using-GangSTR) for more info.
