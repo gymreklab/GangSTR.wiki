@@ -33,4 +33,4 @@ For identifying candidate repeat expansions, we recommend the additional filters
 * `--expansion-prob-hom 0.9`: Keeps loci with a posterior probability of a homozygous expansion beyond a specified threshold greater than 90%. Apply this for autosomal recessive disorders.
 * `--min-call-DP 50: Flags loci without a sufficient number of read pairs to accurately estimate expansion probability.
 
-See [Identifying repeat expansions](gangstr_expansions.md) for more info.
+See [Identifying repeat expansions](https://github.com/gymreklab/GangSTR/wiki/Identifying-repeat-expansions-using-GangSTR) for more info.
