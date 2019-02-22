@@ -25,6 +25,6 @@ dumpSTR \
   --max-call-DP 1000 \
   --filter-spanbound-only \
   --filter-badCI \
-  --expansion-prob-het 0.9 \
+  --expansion-prob-het 0.8 \
   --drop-filtered  		      
 ```
