@@ -1,5 +1,3 @@
-# Filtering GangSTR output
-
 GangSTR VCF files can be filtered using `dumpSTR`, which is packaged as part of our [STRTools](http://github.com/gymreklab/STRTools) suite.
 DumpSTR outputs an annotated VCF file with locus-level filters returned in the FILTER column and call-level filters returned in a FILTER field in the FORMAT for each sample. Filtered genotypes are set to no call.
 
