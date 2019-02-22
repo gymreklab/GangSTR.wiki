@@ -16,7 +16,7 @@ For unbiased scan, this threshold can be set using either an arbitrary cutoff, o
 * Identify loci with high expansion probabilities.
 
 GangSTR returns the FORMAT field `QEXP`, which gives the posterior probability of no expansion, a heterozygous expansion beyond the threshold, or a homozygous expansion.
-You can use your favorite VCF parsing tool to filter on this field, but we recommend [filtering with dumpSTR](gangstr_filtering.md).
+You can use your favorite VCF parsing tool to filter on this field, but we recommend [filtering with dumpSTR](https://github.com/gymreklab/GangSTR/wiki/Filtering-GangSTR-output).
 The example command below reports only loci with candidate heterozygous expansions:
 
 ```
