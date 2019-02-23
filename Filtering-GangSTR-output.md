@@ -15,7 +15,7 @@ Call-level filters:
 Locus-level filters:
 * We recommend using `--filter-regions filter_files/hg19_segmentalduplications.bed.gz --filter-regions-names SEGDUP` to filter loci overlapping annotated segmental duplications in the reference genome, as mapping is unreliable.
 
-## Stringent quality filtering for precise repeat length estimation (Level 2 filters)
+## Stringent quality filtering for precise repeat length estimation (Level 2A filters)
 
 For applications where precise repeat length estimation is required (e.g. genotyping the CODIS forensics STRs, Y-STR genotyping, association testing), we recommend the additional filters (beyond level 1):
 
@@ -25,7 +25,7 @@ For applications where precise repeat length estimation is required (e.g. genoty
 If a large cohort is available, we additionally recommend the locus level filters:
 * `-min-locus-hwep 0.01`: Flags loci with genotype frequencies unexpected based on Hardy Weinberg Equilibrium.
 
-## Identifying candidate repeat expansions (Level 3 filters)
+## Identifying candidate repeat expansions (Level 2B filters)
 
 For identifying candidate repeat expansions, we recommend the additional filters (beyond level 1):
 
