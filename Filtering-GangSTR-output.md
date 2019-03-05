@@ -11,6 +11,7 @@ Call-level filters:
 * `--filter-spanbound-only`: Flags loci where only spanning and/or bounding reads were identified. If no FRR or enclosing reads are found, it is an indication that reads could not be reliably aligned in or near the repeat region.
 * `--filter-badCI`: Flags loci where the maximum likelihood genotype estimates are outside of the bootstrap confidence interval. This indicates that genotype calls are unstable and likely not reliable.
 * `--max-call-DP 1000`: Flags loci where an unusually large number of informative read pairs were identified. If your data is targeted and has very high coverage, you may need to adjust the threshold accordingly.
+* `--min-call-DP 20`: Flags loci with less than 20 total reads used to make the call.
 
 Locus-level filters:
 * We recommend using `--filter-regions filter_files/hg19_segmentalduplications.bed.gz --filter-regions-names SEGDUP` to filter loci overlapping annotated segmental duplications in the reference genome, as mapping is unreliable.
