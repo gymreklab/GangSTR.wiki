@@ -1,4 +1,5 @@
-This page explains the steps required for creating a custom reference panel for any reference genome. These steps can be modified and run from `scripts/create_ref_panel`. Steps:
+This page explains the steps required for creating a custom reference panel for any reference genome. These steps can be modified and run from `scripts/create_ref_panel`. 
+Steps:
 ```
 1_run_TRF.sh
 
