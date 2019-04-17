@@ -1,9 +1,5 @@
 This page explains the steps required for creating a custom reference panel for any reference genome. These steps can be modified and run from `scripts/create_ref_panel`. 
-Steps:
-```
-1_run_TRF.sh
 
-```
 
 # 1 Creating raw reference panel with [Tandem Repeats Finder (TRF)](https://tandem.bu.edu/trf/trf.html)
 The first step is to use [TRF](https://tandem.bu.edu/trf/trf.html) to create a raw reference. After installing TRF on your system, use `1_run_TRF.sh` script to create raw reference panel. You can set the following arguments by editing this script:
